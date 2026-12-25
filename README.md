@@ -1,3 +1,5 @@
+![UnicornNet: type-safe .NET binding for the Unicorn CPU emulator](assets/banner.png)
+
 # UnicornNet
 
 A modern, type-safe .NET binding for the [Unicorn CPU Emulator Engine](https://www.unicorn-engine.org/). UnicornNet enables .NET developers to leverage the powerful multi-architecture CPU emulation capabilities of Unicorn from C# and other .NET languages.
